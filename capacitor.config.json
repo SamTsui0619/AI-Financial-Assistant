@@ -1,0 +1,10 @@
+
+{
+  "appId": "com.aifinance.app",
+  "appName": "AI智能金融",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
